@@ -1,0 +1,57 @@
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.deps.json
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Entities.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Infrastructure.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Interface.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Entities.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Interface.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\bin\Debug\net8.0\Lojistik.Infrastructure.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.csproj.AssemblyReference.cache
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.AssemblyInfoInputs.cache
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.AssemblyInfo.cs
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.csproj.CoreCompileInputs.cache
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.3F3D8EB5.Up2Date
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\refint\Lojistik.Service.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu\Lojistik.Service\obj\Debug\net8.0\ref\Lojistik.Service.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.deps.json
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Entities.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Infrastructure.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Interface.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Entities.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Interface.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Infrastructure.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.csproj.AssemblyReference.cache
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.AssemblyInfoInputs.cache
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.AssemblyInfo.cs
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.csproj.CoreCompileInputs.cache
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.3F3D8EB5.Up2Date
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\refint\Lojistik.Service.dll
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.pdb
+C:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu - Kopya\Lojistik.Service\obj\Debug\net8.0\ref\Lojistik.Service.dll
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.deps.json
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.dll
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Service.pdb
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Entities.dll
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Infrastructure.dll
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Interface.dll
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Entities.pdb
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Interface.pdb
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\bin\Debug\net8.0\Lojistik.Infrastructure.pdb
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.csproj.AssemblyReference.cache
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.AssemblyInfoInputs.cache
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.AssemblyInfo.cs
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.csproj.CoreCompileInputs.cache
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.3F3D8EB5.Up2Date
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.dll
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\refint\Lojistik.Service.dll
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\Lojistik.Service.pdb
+c:\Users\arda\Desktop\lojistik-sevkiyat-otomasyonu -2 - Kopya\Lojistik.Service\obj\Debug\net8.0\ref\Lojistik.Service.dll
