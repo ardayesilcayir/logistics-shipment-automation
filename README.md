@@ -59,7 +59,7 @@ cd lojistik-sevkiyat-otomasyonu
 ### 2. Veritabanı Bağlantısını Ayarlayın
 Proje varsayılan olarak bir `.env` dosyası üzerinden bağlantı dizesini (connection string) okur.
 
-1.  `Lojistik.WPF` klasörü altında `.env` adında bir dosya oluşturun (yoksa).
+1.  `Lojistik.WPF/.env.example` dosyasını aynı klasöre `.env` adıyla kopyalayın. `.env` dosyası `.gitignore` içindedir; gerçek anahtarlarınızı asla commit etmeyin.
 2.  Aşağıdaki formatta kendi SQL Server bağlantı bilginizi ekleyin:
     ```env
     DB_CONNECTION=Server=BILGISAYAR_ADI\SQLEXPRESS;Database=LojistikDb;Trusted_Connection=True;TrustServerCertificate=True;
