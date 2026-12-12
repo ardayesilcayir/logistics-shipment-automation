@@ -34,3 +34,8 @@ test-results/
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Ortam degiskenleri ve gizli anahtarlar (asla commit etme)
+.env
+.env.*
+!.env.example
